@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+body{
+    background-color: #e3e6e6;
+}
+
+/* Navbar */
+/* Box-1 */
+.navbar{
+    background-color: #0f1111;
+    height: 60px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.nav-logo{
+    height: 50px;
+    width: 150px; 
+}
+.logo{
+    background-image: url("images/Amazon-Logo-White-PNG-Isolated-HD.png");
+    background-size:cover;
+    height: 50px;
+    width: 100%;
+}
+
+.border{
+    border: 2px transparent solid;
+}
+.border:hover{
+    border: 2px white solid;
+}
+
+/* Box-2 */
+.deliver{
+    margin-left: 15px;
+    color: #cccccc;
+    font-size: 0.85rem;
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.nav-address{
+    padding: 6px;
+}
+
+/* Box-3 */
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    height: 40px;
+    width: 620px;
+}
+
+.search{
+    background-color: #F7C070;
+}
+.search:hover{
+    background-color: #E8AA54;
+}
+
+.click-orange{
+    border: 3px transparent solid;
+}
+.click-orange:active{
+    border-radius: 9px;
+    border: 3px #E8AA54 solid;
+}
+.search-select{
+    background-color: rgb(255,255,255,0.9);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+}
+.search-panel{
+    width: 90%;
+    border: none;
+}
+.search-icon{
+    width: 45px;
+    color: #0f1111;
+    background-color: #F7C070;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+/* Box - 4 */
+.nav-lang{
+    margin-top: 7px;
+    display: flex;
+    padding: 6px;
+}
+.lang-select{
+    color: white;
+    background-color: #0f1111;
+    font-weight: 700;
+    border: none;
+}
+
+/* Box - 5 */
+.hello{
+    font-weight: 400;
+    font-size: 12px;
+}
+.AL{
+    font-weight: 700;
+    font-size: 14px;
+}
+.nav-signin{
+    padding: 6px;
+}
+
+/* Box - 6 */
+.return{
+    font-weight: 400;
+    font-size: 12px;
+}
+.order{
+    font-weight: 700;
+    font-size: 14px;
+}
+.nav-return{
+    padding: 6px;
+}
+
+/* Box - 7 */
+.nav-cart{
+    display: flex;
+    padding: 6px;
+}
+.cart-icon{
+    font-size: 34px;
+}
+.cart{
+    margin-top: 20px;
+}
+
+/* Panel */
+.panel{
+    background-color: #222f3d;
+    height: 40px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.panel-ops p{
+    display: inline;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 10px;
+    font-size: 0.9rem;
+}
+.panel-ops{
+    width: 95%;
+}
+.panel-all{
+    display: flex;
+    margin-right: 3px;
+    font-weight: 700;
+    padding: 8px;
+}
+.bar-icon{
+    margin-top: 1.5px;
+    margin-right: 4px;
+}
+.all{
+    margin-top: 2px;
+    font-size: 0.9rem;
+}
+
+/* Hero Section */
+.hero-section{
+    background-image:linear-gradient(to bottom, rgba(0, 0, 0, 0) 70%, rgba(227, 230, 230) 100%), url("images/Hero_img.jpg");
+    height: 600px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-msg{
+    height: 40px;
+    width: 96%;
+    color: #0f1111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f6f6;
+    padding: 10px 14px 10px 14px;
+    font-size: 14px;
+}
+.hero-msg a{
+    color: #2162A1;
+    text-decoration: none;
+}
+
+ /* Shop-Section */
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    position: absolute; /* make it overlap */
+    top: 62%;
+    left: 0;
+    right: 0;
+    padding: 0 20px; 
+}
+
+.box{
+    height: 420px;
+    width: 23%;
+    border: 2px #0f1111 solid;
+    background-color: white;
+    padding: 5px 20px 5px 20px;
+    display: inline;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.box-img{
+    height: 350px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.box h2{
+    font-size: 21px;
+}
+.box a{
+    color: #2162A1;
+    text-decoration: none;
+}
+ 
+.box-content-1{
+    background-image: url("images/Box1.jpg");
+    background-size: cover;
+}
+.box-content-2{
+    background-image: url("images/Box2.jpg");
+    background-size: cover;
+}
+.box-content-3{
+    background-image: url("images/Box3.jpg");
+    background-size: cover;
+}
+.box-content-4{
+    background-image: url("images/Box4.jpg");
+    background-size: cover;
+}
+
+/* Footer */
+.footer-panel-1{
+    background-color: #37475a;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+    padding: 15px;
+    color: white;
+    font-size: 13px;
+}
+
+.footer-panel-2{
+    background-color: #222f3d;
+    height: 300px;
+}
+.f2sections{
+
+    display: flex;
+    justify-content: space-evenly;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+ul a{
+    margin-top: 6px;
+    display: block;
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+ul p{
+    margin-top: 45px;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.f2a a{
+    text-decoration: none;
+}
+.f2a:hover{
+    text-decoration:underline #dddddd;
+}
+
+.footer-panel-3{
+    background-color:#222f3d;
+    height: 70px;
+    width: 100%;
+    color: white;
+    border-top: 0.1px white solid;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    background-image: url("images/Amazon-Logo-White-PNG-Isolated-HD.png");
+    background-size:cover;
+    height: 50px;
+    width: 140px;
+}
+
+.footer-panel-4{
+    background-color: #0f1111;
+    height: 50px;
+}
+
+.pages a{
+    color: #dddddd;
+    font-size: 12px;
+    padding: 7px;
+}
+.pages{
+    text-align: center;
+}
+.copyright{
+    color: #dddddd;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.f4a{
+    text-decoration: none;
+}
+.f4a:hover{
+    text-decoration:underline #dddddd;
+}
